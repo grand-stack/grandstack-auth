@@ -10,10 +10,10 @@
   },
   "devDependencies": {
     "@graphql-hive/gateway": "2.15.4",
-    "@types/node": "26.6.6",
-    "graphql": "16.14.2",
+    "@types/node": "26.6.11",
+    "graphql": "16.15.0",
     "typescript": "7.0.2",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   },
   "overrides": {
     "@graphql-tools/utils": "12.1.0",
